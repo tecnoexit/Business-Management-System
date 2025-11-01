@@ -19,17 +19,17 @@ class Transaction(TypedDict):
 class BaseState(rx.State):
     """The base state for the app."""
 
-    active_page: str = "Dashboard"
+    active_page: str = "Panel"
     sidebar_collapsed: bool = False
     nav_items: list[NavItem] = [
-        {"name": "Dashboard", "icon": "layout-grid", "page": "/"},
-        {"name": "Customers", "icon": "users", "page": "/customers"},
-        {"name": "Suppliers", "icon": "truck", "page": "/suppliers"},
-        {"name": "Products", "icon": "package", "page": "/products"},
-        {"name": "Locations", "icon": "map-pin", "page": "/locations"},
-        {"name": "Users", "icon": "user-cog", "page": "/users"},
-        {"name": "Invoices", "icon": "receipt", "page": "/invoices"},
-        {"name": "Point of Sale", "icon": "shopping-cart", "page": "/pos"},
+        {"name": "Panel", "icon": "layout-grid", "page": "/"},
+        {"name": "Clientes", "icon": "users", "page": "/customers"},
+        {"name": "Proveedores", "icon": "truck", "page": "/suppliers"},
+        {"name": "Productos", "icon": "package", "page": "/products"},
+        {"name": "Ubicaciones", "icon": "map-pin", "page": "/locations"},
+        {"name": "Usuarios", "icon": "user-cog", "page": "/users"},
+        {"name": "Facturas", "icon": "receipt", "page": "/invoices"},
+        {"name": "Punto de Venta", "icon": "shopping-cart", "page": "/pos"},
     ]
     total_customers: int = 1256
     total_suppliers: int = 340
@@ -41,14 +41,14 @@ class BaseState(rx.State):
             "name": "John Doe",
             "date": "2024-05-28",
             "amount": 150.0,
-            "status": "Paid",
+            "status": "Pagado",
         },
         {
             "id": "INV-002",
             "name": "Jane Smith",
             "date": "2024-05-28",
             "amount": 300.5,
-            "status": "Paid",
+            "status": "Pagado",
         },
         {
             "id": "INV-003",
@@ -56,20 +56,6 @@ class BaseState(rx.State):
             "date": "2024-05-27",
             "amount": 1200.0,
             "status": "Pending",
-        },
-        {
-            "id": "INV-004",
-            "name": "Tech Solutions",
-            "date": "2024-05-27",
-            "amount": 750.25,
-            "status": "Paid",
-        },
-        {
-            "id": "INV-005",
-            "name": "Mike Johnson",
-            "date": "2024-05-26",
-            "amount": 80.0,
-            "status": "Overdue",
         },
     ]
 
